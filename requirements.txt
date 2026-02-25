@@ -1,0 +1,5 @@
+streamlit
+typing_extensions
+python-dotenv
+google-genai
+ipython
