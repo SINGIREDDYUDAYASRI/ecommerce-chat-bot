@@ -3,3 +3,7 @@ typing_extensions
 python-dotenv
 google-genai
 ipython
+streamlit
+groq
+python-dotenv
+
